@@ -36,7 +36,7 @@ Once you have an instance of the Administrator, you can call these methods:
 
 
 ```
-#getInstance( "AdminService@cfboomAdminApi" ).getAdministrator().getDatasources()#
-#getInstance( "AdminService@cfboomAdminApi" ).getAdministrator().getDatasource( "foo" )#
-#getInstance( "AdminService@cfboomAdminApi" ).getAdministrator().verifyDsn( "foo" )#
+#getInstance( "AdminService@cfboomAdminApi" ).getDatasources()#
+#getInstance( "AdminService@cfboomAdminApi" ).getDatasource( "foo" )#
+#getInstance( "AdminService@cfboomAdminApi" ).verifyDsn( "foo" )#
 ```
