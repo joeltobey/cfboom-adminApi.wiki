@@ -6,7 +6,7 @@ Some convenience methods are:
 
 * `getDatasources()` : Returns a struct of registered datasources
 * `getDatasource(required string name)` : Returns the named datasource
-* `verifyDsn(required string name)` : Verifies the named datasource
+* `verifyDatasource(required string name)` : Verifies the named datasource
 
 ## Installation Instructions
 
@@ -32,11 +32,11 @@ Once you have an instance of the Administrator, you can call these methods:
 
 * `public struct function getDatasources()` : Returns a struct of registered datasources
 * `public struct function getDatasource(required string name)` : Returns the named datasource
-* `public any function verifyDsn(required string name)` : Verifies the named datasource
+* `public boolean function verifyDatasource(required string name)` : Verifies the named datasource
 
 
 ```
 #getInstance( "AdminService@cfboomAdminApi" ).getDatasources()#
 #getInstance( "AdminService@cfboomAdminApi" ).getDatasource( "foo" )#
-#getInstance( "AdminService@cfboomAdminApi" ).verifyDsn( "foo" )#
+#getInstance( "AdminService@cfboomAdminApi" ).verifyDatasource( "foo" )#
 ```
